@@ -1,0 +1,29 @@
+endpoint,split,seed,n_train,n_test,structure_overlap,scaffold_overlap
+Caco-2 Permeability Papp A>B,challenge,42,2157,1616,0,68
+Caco-2 Permeability Papp A>B,random,17,1725,432,0,156
+Caco-2 Permeability Papp A>B,random,42,1725,432,0,146
+Caco-2 Permeability Papp A>B,random,73,1725,432,0,158
+Caco-2 Permeability Papp A>B,scaffold,17,1771,386,0,0
+Caco-2 Permeability Papp A>B,scaffold,42,1750,407,0,0
+Caco-2 Permeability Papp A>B,scaffold,73,1783,374,0,0
+HLM CLint,challenge,42,3759,782,0,43
+HLM CLint,random,17,3007,752,0,267
+HLM CLint,random,42,3007,752,0,280
+HLM CLint,random,73,3007,752,0,275
+HLM CLint,scaffold,17,3087,672,0,0
+HLM CLint,scaffold,42,3074,685,0,0
+HLM CLint,scaffold,73,2950,809,0,0
+KSOL,challenge,42,5128,2170,0,109
+KSOL,random,17,4102,1026,0,390
+KSOL,random,42,4102,1026,0,403
+KSOL,random,73,4102,1026,0,375
+KSOL,scaffold,17,4109,1019,0,0
+KSOL,scaffold,42,4093,1035,0,0
+KSOL,scaffold,73,3980,1148,0,0
+LogD,challenge,42,5039,2270,0,113
+LogD,random,17,4031,1008,0,403
+LogD,random,42,4031,1008,0,386
+LogD,random,73,4031,1008,0,368
+LogD,scaffold,17,4126,913,0,0
+LogD,scaffold,42,4050,989,0,0
+LogD,scaffold,73,4115,924,0,0
