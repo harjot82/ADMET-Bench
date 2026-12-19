@@ -91,3 +91,7 @@ Retrospective public holdout, fixed hyperparameters, no prospective validation, 
 metrics.csv, predictions.csv.gz, splits.csv, summary.csv, paired_split_differences.csv, audit and figures. Review skipped.csv. No claim of superiority without reviewing results.
 ### Compressed predictions
 The full prediction table is stored losslessly as `results/predictions.csv.gz` to accommodate browser upload limits. Read it with `pandas.read_csv("results/predictions.csv.gz")`. The notebook generates the original uncompressed CSV.
+
+## License
+
+The original project code is released under the MIT License. The source dataset remains subject to its original licensing and attribution requirements.
